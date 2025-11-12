@@ -1,0 +1,12 @@
+.product:hover{
+   transform: scale(1.15);
+}
+
+.remove:hover{
+    background-color: #364153;
+    color: white;
+}
+.add:hover{
+    background-color: #364153;
+    color: white;
+}
